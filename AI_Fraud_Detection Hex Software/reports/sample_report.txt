@@ -1,0 +1,7 @@
+Sample Fraud Detection Report
+
+This sample report file is provided to verify that the reports page is visible.
+
+- Model: Fraud detection classifier
+- Status: Sample report generated
+- Notes: Replace this file with your own report files in the reports directory.

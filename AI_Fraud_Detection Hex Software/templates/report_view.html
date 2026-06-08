@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Report - {{ filename }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h1>{{ filename }}</h1>
+    <pre class="report-content">{{ content }}</pre>
+    <div class="button-row">
+        <a class="button-link" href="/report">Back to Reports</a>
+        <a class="button-link" href="/">Home</a>
+    </div>
+</div>
+</body>
+</html>

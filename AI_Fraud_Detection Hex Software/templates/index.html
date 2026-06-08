@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Fraud Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h1>AI Fraud Detection System</h1>
+
+    <img src="{{ url_for('static', filename='images/mohamed_hassan-fraud-prevention-3188092_1920.jpg') }}" alt="Fraud Detection" class="hero-image">
+
+    <form action="/predict" method="post">
+
+    <label>Amount:</label>
+    <input type="number" name="amount" step="any" placeholder="Enter transaction amount" required><br><br>
+
+    <label>Old Balance:</label>
+    <input type="number" name="oldbalanceOrg" step="any" placeholder="Enter old account balance" required><br><br>
+
+    <label>New Balance:</label>
+    <input type="number" name="newbalanceOrig" step="any" placeholder="Enter new account balance" required><br><br>
+
+    {% if error_message %}
+        <div class="error-message">{{ error_message }}</div>
+    {% endif %}
+
+    <button type="submit">Detect Fraud</button>
+    <a class="report-link" href="/report">View Report</a>
+
+    </form>
+</div>
+
+</body>
+</html>

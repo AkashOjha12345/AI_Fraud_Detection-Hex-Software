@@ -1,0 +1,185 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f7fc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Main Container */
+.container {
+    width: 450px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.container h1 {
+    color: #1e3a8a;
+    margin-bottom: 20px;
+}
+
+/* Form Styling */
+.form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;
+}
+
+input:focus {
+    border-color: #2563eb;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+.error-message {
+    color: #b91c1c;
+    background: #fee2e2;
+    border: 1px solid #fca5a5;
+    border-radius: 10px;
+    padding: 12px 16px;
+    margin-bottom: 16px;
+}
+
+.prediction-card {
+    padding: 30px 20px;
+    border-radius: 16px;
+    font-size: 28px;
+    margin-bottom: 24px;
+    font-weight: bold;
+    border: 2px solid transparent;
+}
+
+.prediction-card.fraud {
+    color: #b91c1c;
+    background: #fee2e2;
+    border-color: #fca5a5;
+}
+
+.prediction-card.safe {
+    color: #166534;
+    background: #dcfce7;
+    border-color: #86efac;
+}
+
+.button-row {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.button-link,
+.report-link,
+.report-file-link {
+    display: inline-block;
+    margin-top: 12px;
+    color: white;
+    background: #2563eb;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.report-link,
+.report-file-link {
+    background: #10b981;
+}
+
+.report-file-link:hover {
+    background: #059669;
+}
+
+.button-link:hover {
+    background: #1d4ed8;
+}
+
+.report-content {
+    text-align: left;
+    white-space: pre-wrap;
+    word-break: break-word;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 20px 0;
+    max-height: 450px;
+    overflow: auto;
+}
+
+.hero-image {
+    width: 100%;
+    max-width: 100%;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+/* Result Page */
+.result {
+    text-align: center;
+}
+
+.fraud {
+    color: red;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.safe {
+    color: green;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    background: #2563eb;
+    padding: 10px 20px;
+    border-radius: 8px;
+    display: inline-block;
+    margin-top: 15px;
+}
+
+a:hover {
+    background: #1d4ed8;
+}

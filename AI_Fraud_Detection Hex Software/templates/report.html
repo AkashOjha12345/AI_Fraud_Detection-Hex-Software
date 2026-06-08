@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fraud Detection Report</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h1>Fraud Detection Report</h1>
+
+    {% if reports %}
+        <p>Available reports:</p>
+        <ul class="report-list">
+            {% for report_file in reports %}
+                <li>
+                    <a class="report-file-link" href="{{ url_for('report_file', filename=report_file) }}">{{ report_file }}</a>
+                </li>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <p>No report files are available in the <code>reports/</code> folder.</p>
+        <p>To add a report, place a file in the <code>reports/</code> directory.</p>
+    {% endif %}
+
+    <a class="button-link" href="/">Back to Home</a>
+</div>
+</body>
+</html>
